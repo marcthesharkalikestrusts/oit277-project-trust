@@ -1,0 +1,1237 @@
+[
+  {
+    "advisor_id": "adv_001",
+    "name": "Eleanor Whitcombe",
+    "firm": "Whitcombe & Reyes Trust Counsel",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "SD",
+      "MN"
+    ],
+    "licensed_states": [
+      "SD",
+      "MN"
+    ],
+    "trust_types_handled": [
+      "dynasty",
+      "dapt",
+      "irrevocable_grantor",
+      "irrevocable_non_grantor"
+    ],
+    "minimum_aum_usd": 10000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "estate_planning_heirs",
+      "distribution_control"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "executive_summary",
+    "philosophy": "Multigenerational planning is governance, not paperwork. Every dynasty trust I draft assumes that beneficiaries fifty years from now will have priorities I cannot predict, so I build in directed-trustee structures, decanting flexibility, and quiet-period provisions before tax efficiency ever enters the conversation. South Dakota situs is a tool, not a religion; we use it where the rule against perpetuities and creditor protection genuinely matter to the family.",
+    "representative_engagement": "Drafted a tiered dynasty trust for a fourth-generation industrial family with operating businesses in three states. Layered a private trust company structure on top so the family could replace investment advisors without repapering. Built sibling-protector roles for distribution review and a sunset clause for the protector committee at year forty.",
+    "years_experience": 22,
+    "headshot_url": "",
+    "fee_structure": "hourly",
+    "personal_bio": "I lead with structure. Twenty-two years in, I have learned that families do best when the framework is clear up front and the conversations stay focused. I will not send you weekly check-ins; I will send you a quarterly memo that says exactly what changed and why. Outside work I run a half-marathon every spring."
+  },
+  {
+    "advisor_id": "adv_002",
+    "name": "Marcus Kalani",
+    "firm": "Kalani Trust Law",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "SD"
+    ],
+    "licensed_states": [
+      "SD"
+    ],
+    "trust_types_handled": [
+      "dynasty",
+      "dapt",
+      "irrevocable_grantor"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "estate_planning_heirs"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "moderate",
+    "communication_style": "educational",
+    "philosophy": "Most clients arrive having read three articles about DAPTs and one blog post that scared them. My first job is to teach. We sit with the seasoning rules, the fraudulent-transfer thresholds, and the exit-strategy questions until the client can argue both sides. Only then do we draft. A trust the settlor cannot explain is a trust the settlor will resent.",
+    "representative_engagement": "Walked a tech founder through a self-settled DAPT funded with pre-IPO shares, explicitly modeling the four-year seasoning window against a likely lock-up expiration. The client ultimately funded earlier than originally proposed and avoided a creditor exposure window that would have voided protection.",
+    "years_experience": 14,
+    "headshot_url": "",
+    "fee_structure": "flat",
+    "personal_bio": "I came to law from a teaching background and it shows. I would rather spend an extra hour in our first meeting making sure you understand what you are signing than rush you through. I am cautious by temperament \u2014 measured, methodical, slow to commit \u2014 and clients who want to think out loud tend to thrive with me."
+  },
+  {
+    "advisor_id": "adv_003",
+    "name": "Priya Anand",
+    "firm": "Black Hills Fiduciary Group",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "SD",
+      "WY"
+    ],
+    "licensed_states": [
+      "SD",
+      "WY"
+    ],
+    "trust_types_handled": [
+      "dynasty",
+      "dapt",
+      "irrevocable_non_grantor"
+    ],
+    "minimum_aum_usd": 15000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "distribution_control",
+      "privacy"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business",
+      "real_estate"
+    ],
+    "typical_client_size": "UHNW",
+    "risk_orientation": "conservative",
+    "communication_style": "high_touch",
+    "philosophy": "I work with families whose wealth precedes them and will outlive them. The work is slow on purpose \u2014 quarterly family meetings, written letters of wishes that we revise every two years, careful review of every decanting decision before it happens. Creditor protection is real but secondary; the harder problem is keeping a family functional across three generations.",
+    "representative_engagement": "Restructured a 1980s-era irrevocable trust whose original beneficiaries had grown into adversarial branches. Used non-judicial settlement agreements and a directed-trustee migration to South Dakota to give each branch its own investment authority while preserving the underlying dynasty timeline.",
+    "years_experience": 28,
+    "headshot_url": "",
+    "fee_structure": "retainer",
+    "personal_bio": "I take fewer clients than most attorneys at my level because the work I do requires knowing a family in detail. I am careful, deliberate, and I would rather miss a transaction window than draft something I am not sure of. Expect long conversations, written notes, and a follow-up call a week later because I thought of one more question."
+  },
+  {
+    "advisor_id": "adv_004",
+    "name": "Daniel Hartmann",
+    "firm": "Sioux Falls Trust Partners",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "SD"
+    ],
+    "licensed_states": [
+      "SD"
+    ],
+    "trust_types_handled": [
+      "dynasty",
+      "dapt"
+    ],
+    "minimum_aum_usd": 8000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "estate_planning_heirs"
+    ],
+    "asset_specializations": [
+      "private_business",
+      "concentrated_stock"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "executive_summary",
+    "philosophy": "The right structure should let a founder say yes to risk in their operating company because the personal balance sheet is genuinely walled off. I draft for that yes. We use SD situs where the case is strong, layer in trust protectors with real teeth, and pressure-test the structure against the kinds of creditor scenarios most attorneys hand-wave through.",
+    "representative_engagement": "Built a parallel DAPT and dynasty trust for a serial founder mid-Series-C, timed to fund before a personal guarantee was required on the next round. Structured the dynasty trust to hold board-direction rights so the founder retained voting control without retaining ownership.",
+    "years_experience": 16,
+    "headshot_url": "",
+    "fee_structure": "hourly",
+    "personal_bio": "I move quickly and I expect my clients to as well. If you want a six-month consultation arc, I am not your attorney. If you want to walk in with a deal closing in eight weeks and walk out with a structure that holds, we will get along. I am direct to the point of bluntness \u2014 most founders find that refreshing."
+  },
+  {
+    "advisor_id": "adv_005",
+    "name": "Hannah Rosenthal",
+    "firm": "Rosenthal Charitable Strategies",
+    "role": "tax_advisor",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "NY",
+      "NJ",
+      "CT",
+      "TX"
+    ],
+    "trust_types_handled": [
+      "crt",
+      "clt",
+      "revocable"
+    ],
+    "minimum_aum_usd": 3000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "charitable_giving",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "real_estate",
+      "diversified_equities"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "moderate",
+    "communication_style": "collaborative",
+    "philosophy": "Charitable trusts are math problems wrapped around values. The math has to clear \u2014 payout rates, term lengths, remainder-interest deductions \u2014 but the values matter more. I spend the first meeting asking what the client wants their money to actually do, then I find the structure that lets that happen without donating tax efficiency to the IRS.",
+    "representative_engagement": "Designed a 20-year CRUT funded with low-basis biotech stock for a client diagnosed with a chronic illness. Sized the payout so the income covered medical-support costs, named two operating charities as remainder beneficiaries with a step-up provision tied to performance metrics.",
+    "years_experience": 18,
+    "headshot_url": "",
+    "fee_structure": "flat",
+    "personal_bio": "I do my best work in conversation. The structures we build together usually take shape over three or four meetings where the client and I work through scenarios out loud. I am warm but practical \u2014 I will push back when something is not working \u2014 and I think charitable planning should feel personal, not transactional."
+  },
+  {
+    "advisor_id": "adv_006",
+    "name": "Theodore Clarke",
+    "firm": "Clarke Family Office Tax",
+    "role": "tax_advisor",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "NY",
+      "MA"
+    ],
+    "trust_types_handled": [
+      "crt",
+      "clt",
+      "irrevocable_non_grantor"
+    ],
+    "minimum_aum_usd": 10000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "charitable_giving",
+      "tax_optimization",
+      "estate_planning_heirs"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business",
+      "diversified_equities"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "executive_summary",
+    "philosophy": "Tax efficiency without philanthropic intent is just deferral. I will not run the numbers on a CRT for a client who does not actually want to give \u2014 they will be unhappy with the trust in five years. For clients who do want to give, my job is to make the gift larger than they thought possible.",
+    "representative_engagement": "Modeled a CLAT funded with appreciated private equity carry for a hedge-fund partner facing a large income event. The lead annuity to the family foundation cleared the partner's existing pledges and accelerated a remainder transfer to children at a near-zero gift tax cost.",
+    "years_experience": 24,
+    "headshot_url": "",
+    "fee_structure": "retainer",
+    "personal_bio": "Twenty-four years working with families who do not have time for unnecessary detail. I deliver one-page summaries with recommendations, and I am comfortable making the call when a client asks me to. I am reserved by temperament, more comfortable being precise than persuasive, and my best work happens in writing."
+  },
+  {
+    "advisor_id": "adv_007",
+    "name": "Olivia Park",
+    "firm": "Park & Halberstam CPAs",
+    "role": "tax_advisor",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "NY"
+    ],
+    "trust_types_handled": [
+      "crt",
+      "clt"
+    ],
+    "minimum_aum_usd": 2000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "charitable_giving",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "real_estate"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "conservative",
+    "communication_style": "educational",
+    "philosophy": "Most charitable-trust mistakes are mechanical: wrong payout rate, wrong term, wrong remainder beneficiary. I fix those before the fancy planning starts. My clients tend to be first-time charitable-trust users who need someone to explain why a NIMCRUT is not a CRUT and why the choice changes their tax bill by six figures.",
+    "representative_engagement": "Set up a 10-year flip-CRUT for a client selling a Manhattan brownstone. The flip provision waited until the property sold so we did not have to value the income interest against an illiquid asset, and the post-flip annuity funded a college-tuition stream for grandchildren.",
+    "years_experience": 11,
+    "headshot_url": "",
+    "fee_structure": "hourly",
+    "personal_bio": "I am a CPA by training and a careful one. New charitable-trust users sometimes want me to move faster than I do, but I have learned that the cost of getting a CRT wrong is much higher than the cost of one extra week explaining why we are doing it this way. I am patient, methodical, and I assume nothing."
+  },
+  {
+    "advisor_id": "adv_008",
+    "name": "Vincent Marchetti",
+    "firm": "Marchetti Tax Strategy",
+    "role": "tax_advisor",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "NY",
+      "FL"
+    ],
+    "trust_types_handled": [
+      "crt",
+      "clt",
+      "revocable",
+      "irrevocable_grantor"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "charitable_giving",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "private_credit",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "collaborative",
+    "philosophy": "Aggressive in tax planning means defensible-but-uncomfortable, not reckless. I push to the edge of what the regulations clearly permit and document the position thoroughly. My clients tend to be operators who understand that a tax position taken without a memo is a tax position waiting to fail an audit.",
+    "representative_engagement": "Coordinated a stacked CRUT-and-DAF strategy for a real-estate sponsor who realized a single $40M capital gain. Structured the CRUT lead to fund a private foundation grant calendar over fifteen years and routed the DAF as the immediate-use philanthropy vehicle.",
+    "years_experience": 19,
+    "headshot_url": "",
+    "fee_structure": "flat",
+    "personal_bio": "I push hard within the rules, and I want clients who can push back. Tax planning at this scale is a contact sport \u2014 the difference between a good outcome and a great one is how aggressively you defend a position. I am direct, I document everything, and I am comfortable being the loudest person in the room when it matters."
+  },
+  {
+    "advisor_id": "adv_009",
+    "name": "Sarah Levin",
+    "firm": "Levin Wealth Partners",
+    "role": "wealth_manager",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "CA"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor"
+    ],
+    "minimum_aum_usd": 2000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "diversified_equities",
+      "private_business"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "moderate",
+    "communication_style": "high_touch",
+    "philosophy": "I work primarily with founders and early employees coming through a liquidity event. The trust is one tool inside a larger plan that has to handle concentration, taxes, and the very real question of what enough means for this family. I do not believe in gestures \u2014 every recommendation has to survive being explained at a kitchen table.",
+    "representative_engagement": "Built a coordinated revocable trust and 10b5-1 plan for a Series-D engineering lead approaching a tender offer. Diversified through a charitable-remainder vehicle for the most appreciated lots and used the revocable trust to handle the household balance sheet with minimal probate exposure for a young family.",
+    "years_experience": 13,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "I am a relationships advisor in a numbers field. The technical work has to be right \u2014 I take that as table stakes \u2014 but my real value is in being present for the moments when clients need someone steady. I check in often, I remember the small things, and I keep my client list small enough that I actually can."
+  },
+  {
+    "advisor_id": "adv_010",
+    "name": "Andrew Tomori",
+    "firm": "Pacific Crest Advisors",
+    "role": "wealth_manager",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "CA",
+      "WA"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "crt"
+    ],
+    "minimum_aum_usd": 3000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "business_succession"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business",
+      "diversified_equities"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "moderate",
+    "communication_style": "educational",
+    "philosophy": "ESOP exits and founder transitions are my home territory. The revocable trust is the connective tissue \u2014 it links the operating-company exit, the personal balance sheet, and the succession plan. I show clients spreadsheets so they can see why each piece exists. If the spreadsheet does not convince them, the structure is wrong.",
+    "representative_engagement": "Coordinated a partial-ESOP transaction for a $30M California manufacturing company. Used a revocable trust to consolidate the founder's personal holdings, routed seller-financed notes through a defective grantor trust, and timed installment payments to fund the founder's post-exit lifestyle without forcing further dispositions.",
+    "years_experience": 17,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "I show up with spreadsheets. My clients tend to be operators who learned to think in models, and the way I build trust is by walking through the numbers together. I am patient, articulate, and I would rather lose a client to a slower process than win one with a glossy pitch."
+  },
+  {
+    "advisor_id": "adv_011",
+    "name": "Mei-Lin Shaw",
+    "firm": "Shaw Private Wealth",
+    "role": "wealth_manager",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "CA"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "special_needs"
+    ],
+    "minimum_aum_usd": 2000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "concentrated_stock",
+      "real_estate"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "conservative",
+    "communication_style": "high_touch",
+    "philosophy": "Most of my clients are professionals \u2014 physicians, partners, engineers \u2014 who have accumulated wealth quietly and want their plan to feel quiet. We build a revocable trust around real-life logistics: what happens if you are incapacitated, what happens to the house, who pays the property taxes the month you die. Boring questions, answered carefully.",
+    "representative_engagement": "Set up a coordinated revocable-and-pour-over plan for a dual-physician household with two minor children. Structured guardianship provisions, a separate irrevocable life-insurance trust, and a 529 funding schedule that ran on autopilot through the trustee until the youngest child reached 25.",
+    "years_experience": 15,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "Quiet wealth, quiet planning. I like clients whose financial lives are calm and want to keep them that way. I am not flashy, I do not chase complex structures, and I take pride in being the advisor who answers the phone when something unusual happens. Boring is a feature, not a bug."
+  },
+  {
+    "advisor_id": "adv_012",
+    "name": "Robert Aiello",
+    "firm": "Bay Capital Management",
+    "role": "wealth_manager",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "CA"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "crt"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "business_succession",
+      "tax_optimization",
+      "estate_planning_heirs"
+    ],
+    "asset_specializations": [
+      "private_business",
+      "concentrated_stock",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "executive_summary",
+    "philosophy": "Wealth managers either run the household or run the exit. I run exits. The operating company sale is the moment everything else gets decided \u2014 trust funding, charitable timing, family communication. Get the timing wrong on any of those and the next ten years feel reactive. My job is to make the next ten years feel chosen.",
+    "representative_engagement": "Quarterbacked a sale-leaseback for a $90M California logistics business, coordinating revocable-trust restatement, CRUT funding for the most-appreciated real estate parcels, and a structured-payment schedule for the founder's earn-out. Closed the trust funding the same week as the sale, not the quarter after.",
+    "years_experience": 21,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "Twenty-one years closing exits. I am decisive, time-disciplined, and comfortable being the person in the room who says 'this is what we are doing.' Clients who want a sounding board do not usually pick me; clients who want a quarterback do. I run my own household balance sheet the way I would run yours."
+  },
+  {
+    "advisor_id": "adv_013",
+    "name": "Catherine Boetsch",
+    "firm": "Wilmington Trust Fiduciary Services",
+    "role": "trust_officer",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "DE"
+    ],
+    "trust_types_handled": [
+      "irrevocable_grantor",
+      "irrevocable_non_grantor",
+      "dynasty",
+      "ing"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "distribution_control"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "concentrated_stock",
+      "private_business"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "executive_summary",
+    "philosophy": "A trust officer's job is to be predictable. I do not draft, I do not opine on the marriage, I administer. Clients hire me because I will execute the trust as written \u2014 including the parts that are inconvenient \u2014 and because Delaware case law gives both sides clean precedent when something becomes contested.",
+    "representative_engagement": "Administered a 25-year irrevocable grantor trust through three trustee transitions and one beneficiary-led modification. Maintained continuity of investment policy across the changes by holding investment-direction authority in a separate committee and limiting the corporate trustee's role to discretionary distributions.",
+    "years_experience": 26,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "I administer; I do not strategize. My job is to do what the trust says, predictably, even when it is inconvenient. I am professional, steady, and not particularly warm \u2014 that is the job description, not a personality flaw. Clients who want a friend hire elsewhere; clients who want a fiduciary who executes as written hire me."
+  },
+  {
+    "advisor_id": "adv_014",
+    "name": "James Okonjo",
+    "firm": "Wilmington Trust Fiduciary Services",
+    "role": "trust_officer",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "DE"
+    ],
+    "trust_types_handled": [
+      "irrevocable_grantor",
+      "irrevocable_non_grantor",
+      "ing"
+    ],
+    "minimum_aum_usd": 8000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "distribution_control",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "concentrated_stock",
+      "private_credit"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "conservative",
+    "communication_style": "collaborative",
+    "philosophy": "Delaware works because the case law is deep and the legislature listens. I lean on both. When a beneficiary asks why I cannot distribute against the trust language, I would rather walk through the relevant Court of Chancery decisions than fall back on policy. Clients who appreciate that kind of conversation tend to be the right fit.",
+    "representative_engagement": "Resolved a contested distribution request from a remainder beneficiary in a long-running irrevocable grantor trust. Used a Delaware non-judicial settlement to clarify the standard for health-and-education distributions without forcing the family into a contested petition.",
+    "years_experience": 19,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "I came up in litigation and crossed over to administration mid-career. I read trust language the way a careful lawyer reads contract language \u2014 looking for the line where intent becomes ambiguous. I am collaborative with families and counsel, conservative in distributions, and I think the best trust officer is one nobody has to think about."
+  },
+  {
+    "advisor_id": "adv_015",
+    "name": "Margaret Leeson",
+    "firm": "Brandywine Trust Company",
+    "role": "trust_officer",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "DE"
+    ],
+    "trust_types_handled": [
+      "irrevocable_grantor",
+      "irrevocable_non_grantor",
+      "ing"
+    ],
+    "minimum_aum_usd": 10000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "tax_optimization",
+      "privacy",
+      "distribution_control"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business",
+      "diversified_equities"
+    ],
+    "typical_client_size": "UHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "executive_summary",
+    "philosophy": "Privacy is operational. It is not a clause you add to the trust \u2014 it is the way the trust is administered, who receives statements, how requests are routed, what gets put in writing. Clients who are public figures or whose business interests demand discretion need a trust officer who treats those questions as primary, not aesthetic.",
+    "representative_engagement": "Administered an ING trust for a former public-company executive transitioning into a politically sensitive role. Structured all communications through counsel-of-record, limited beneficiary statements to in-person review, and coordinated with state-level regulators on conflict disclosures without exposing the underlying holdings.",
+    "years_experience": 23,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "Discretion is my whole practice. I work with clients whose financial lives are subject to public scrutiny, and most of what I do is keeping the noise off their balance sheets. I am formal in writing, formal in person, and the most generous thing I can offer most clients is being completely uninteresting at parties."
+  },
+  {
+    "advisor_id": "adv_016",
+    "name": "Henry Castelluccio",
+    "firm": "First Delaware Trust",
+    "role": "trust_officer",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "DE"
+    ],
+    "trust_types_handled": [
+      "irrevocable_grantor",
+      "dynasty",
+      "irrevocable_non_grantor"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "distribution_control"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "conservative",
+    "communication_style": "high_touch",
+    "philosophy": "Trust administration is a relationship business that pretends to be a paperwork business. The paperwork has to be flawless, but the work that matters happens in the conversations no one bills for \u2014 the call from a beneficiary going through a divorce, the question about a child's drug-treatment program. I make room for those.",
+    "representative_engagement": "Provided continuity of trustee services across a four-year period in which a beneficiary went through bankruptcy, remarried, and inherited from a separate estate. Coordinated with multiple counsel teams to keep distributions consistent with the trust's discretionary standard while protecting against creditor claims.",
+    "years_experience": 25,
+    "headshot_url": "",
+    "fee_structure": "aum_pct",
+    "personal_bio": "I have been a trust officer for twenty-five years and I have buried more clients than I have onboarded in the last five. That perspective shapes the work. I am conservative with distributions and generous with my time. The phone calls that matter are usually the ones the institutional bank does not know how to take."
+  },
+  {
+    "advisor_id": "adv_017",
+    "name": "Walt Kerrigan",
+    "firm": "Kerrigan Estate Planning",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "WY"
+    ],
+    "licensed_states": [
+      "WY",
+      "MT"
+    ],
+    "trust_types_handled": [
+      "dapt",
+      "irrevocable_grantor",
+      "irrevocable_non_grantor"
+    ],
+    "minimum_aum_usd": 2000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "privacy"
+    ],
+    "asset_specializations": [
+      "real_estate",
+      "private_business",
+      "concentrated_stock"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "moderate",
+    "communication_style": "collaborative",
+    "philosophy": "Wyoming is a hands-on jurisdiction. The case law is thinner than Delaware's but the statutes are sharper, and the legislature has been deliberate about asset-protection mechanics. I treat clients as collaborators, not subjects \u2014 we talk through the protection mechanism until they understand it well enough to defend it under questioning.",
+    "representative_engagement": "Built a Wyoming-situs DAPT for a physician group concerned about malpractice exposure that exceeded their insurance limits. Funded with a holding company that owned the practice's real estate and a portion of the physicians' personal investment portfolios, with seasoning timed against the state's two-year fraudulent-transfer window.",
+    "years_experience": 17,
+    "headshot_url": "",
+    "fee_structure": "flat",
+    "personal_bio": "I work in conversation. My ideal first meeting is two hours where the client teaches me their business and I teach them what Wyoming actually does for them. I am direct without being abrupt, opinionated without being inflexible, and I would rather draft slowly with a client who asks questions than quickly with one who does not."
+  },
+  {
+    "advisor_id": "adv_018",
+    "name": "Linda Chau",
+    "firm": "High Plains Estate Group",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "WY"
+    ],
+    "licensed_states": [
+      "WY"
+    ],
+    "trust_types_handled": [
+      "dapt",
+      "irrevocable_grantor"
+    ],
+    "minimum_aum_usd": 1500000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection"
+    ],
+    "asset_specializations": [
+      "real_estate",
+      "private_business"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "conservative",
+    "communication_style": "educational",
+    "philosophy": "Asset protection is risk management before it is tax planning. I want to know what could realistically come for the client \u2014 a contract dispute, a tort claim, a business partner \u2014 before I draft a single page. The protection mechanism has to match the threat. A trust that protects against a phantom risk while leaving a real one open is malpractice in a nice suit.",
+    "representative_engagement": "Designed a layered protection plan for a contractor whose business carried regular litigation exposure. Used a Wyoming holding LLC under a DAPT to separate the contractor's personal residence and investment accounts from the operating exposure, and timed funding before a known dispute had matured into a filed case.",
+    "years_experience": 14,
+    "headshot_url": "",
+    "fee_structure": "flat",
+    "personal_bio": "I came up doing risk management for an insurer before I went to law school, and that shapes everything. I am not in the business of building complex structures for clients who do not need them. I am careful, I explain my reasoning, and I am willing to tell a client they do not need what they came in asking for."
+  },
+  {
+    "advisor_id": "adv_019",
+    "name": "Bryce Fontaine",
+    "firm": "Fontaine & Associates",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "WY",
+      "CO"
+    ],
+    "licensed_states": [
+      "WY",
+      "CO",
+      "FL"
+    ],
+    "trust_types_handled": [
+      "dapt",
+      "irrevocable_grantor",
+      "irrevocable_non_grantor"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "estate_planning_heirs"
+    ],
+    "asset_specializations": [
+      "real_estate",
+      "concentrated_stock",
+      "private_business"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "executive_summary",
+    "philosophy": "Clients hire me when they want a structure that will hold up the first time it is tested. I do not draft for theoretical edge cases \u2014 I draft for the specific dispute the client is most likely to face, then confirm the structure is broadly defensible. The conversation is short and direct. Most engagements close in two meetings.",
+    "representative_engagement": "Built a Wyoming DAPT for a real-estate developer whose recent project had drawn an environmental review. Funded the trust with the developer's personal investment portfolio and a vacation residence, leaving the operating LLCs outside the trust where insurance and indemnity provisions could carry the load.",
+    "years_experience": 20,
+    "headshot_url": "",
+    "fee_structure": "hourly",
+    "personal_bio": "I work fast and I work direct. Most of my engagements close in two meetings \u2014 one to understand the threat, one to execute. I have no interest in long retainers or relationship-building for its own sake. If the work needs to move, I move it. If it does not, I would rather you not pay me."
+  },
+  {
+    "advisor_id": "adv_020",
+    "name": "Erin McCabe",
+    "firm": "Cheyenne Trust Group",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "WY"
+    ],
+    "licensed_states": [
+      "WY",
+      "ID"
+    ],
+    "trust_types_handled": [
+      "dapt",
+      "irrevocable_grantor"
+    ],
+    "minimum_aum_usd": 2000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "privacy"
+    ],
+    "asset_specializations": [
+      "real_estate",
+      "concentrated_stock"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "moderate",
+    "communication_style": "high_touch",
+    "philosophy": "I take fewer clients than the firm could support because asset-protection planning requires me to know the client's life in detail. Threats come from places that look unrelated on a balance sheet \u2014 a son-in-law's business, a co-investor's tax filings \u2014 and the structure has to anticipate them. Slow intake is part of the value, not a bug.",
+    "representative_engagement": "Set up a Wyoming DAPT for a divorced executive whose former spouse had recently filed against another family member. Coordinated with family counsel to ensure no funded asset had a tracing argument back to a marital-property claim, and built notice provisions that triggered legal review before any distribution could be processed.",
+    "years_experience": 18,
+    "headshot_url": "",
+    "fee_structure": "retainer",
+    "personal_bio": "Slow intake, deep relationships. I take maybe ten new clients a year and I know each of them well. I am thoughtful, somewhat private, and I keep my client list small on purpose. The advisors who do this well at scale are very good; I am not interested in scale, so I do it the only way I know."
+  },
+  {
+    "advisor_id": "adv_021",
+    "name": "Jordan Whitlock",
+    "firm": "Whitlock Cross-Border Counsel",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "NY",
+      "CA",
+      "FL",
+      "TX",
+      "IL"
+    ],
+    "licensed_states": [
+      "NY",
+      "CA",
+      "FL",
+      "TX",
+      "IL"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "irrevocable_non_grantor",
+      "dynasty",
+      "dapt",
+      "crt",
+      "clt",
+      "special_needs"
+    ],
+    "minimum_aum_usd": 2000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "tax_optimization",
+      "asset_protection",
+      "charitable_giving"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "real_estate",
+      "private_business",
+      "diversified_equities"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "collaborative",
+    "philosophy": "Generalist is a label, not an excuse for shallow work. My practice spans jurisdictions because clients increasingly do \u2014 a Texas operating company, a New York apartment, a Florida residency, a California tech-employer relationship. Stitching that together cleanly is its own specialty. I do not draft DAPTs alone; I co-counsel with situs specialists when the structure demands it.",
+    "representative_engagement": "Coordinated a multi-state estate plan for a family with operating real estate in Texas, a primary residence in Florida, and pending litigation in California. Used a Texas revocable trust as the anchor, funded a Wyoming DAPT for the most exposed assets, and carved out the California issues to a local co-counsel team.",
+    "years_experience": 22,
+    "headshot_url": "",
+    "fee_structure": "hourly",
+    "personal_bio": "I am a generalist who co-counsels with specialists when the work demands it \u2014 which is most engagements. I am collaborative with clients and with other attorneys, comfortable not being the smartest person in the room, and I think the role of cross-border counsel is to be the conductor, not the soloist."
+  },
+  {
+    "advisor_id": "adv_022",
+    "name": "Aisha Khoury",
+    "firm": "Khoury Family Wealth",
+    "role": "wealth_manager",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "NY",
+      "CA",
+      "TX",
+      "FL",
+      "IL"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "crt",
+      "clt",
+      "dynasty",
+      "dapt"
+    ],
+    "minimum_aum_usd": 4000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "tax_optimization",
+      "charitable_giving",
+      "business_succession"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "concentrated_stock",
+      "private_business",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "high_touch",
+    "philosophy": "Family wealth is rarely about a single optimization. The clients who land with me have lives that span industries and geographies, and they want one person who can see the whole shape. I am that person. I bring in specialist counsel where it matters, but the relationship \u2014 the calendar, the family meeting, the boring follow-up \u2014 sits with me.",
+    "representative_engagement": "Acted as primary advisor for a family with founder wealth in technology, inherited real estate in the Northeast, and a charitable foundation supporting medical research. Maintained the calendar across three trust counsel teams and coordinated annual gifting, foundation grants, and trust-funding cycles into one rhythm.",
+    "years_experience": 19,
+    "headshot_url": "",
+    "fee_structure": "retainer",
+    "personal_bio": "My practice is built on being the one person who sees the whole picture. I keep families' calendars, I run their family meetings, and I follow up on the boring stuff. I am warm, organized, and patient. The technical specialists do the technical work; my job is to make sure they all show up at the right moment."
+  },
+  {
+    "advisor_id": "adv_023",
+    "name": "Carl Northrup",
+    "firm": "Northrup Estate Strategies",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "IL",
+      "MO",
+      "KY"
+    ],
+    "licensed_states": [
+      "IL",
+      "MO",
+      "KY",
+      "TN",
+      "TX"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "irrevocable_non_grantor",
+      "dynasty",
+      "crt",
+      "clt"
+    ],
+    "minimum_aum_usd": 2500000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "business_succession",
+      "charitable_giving",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "private_business",
+      "real_estate",
+      "concentrated_stock",
+      "diversified_equities"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "educational",
+    "philosophy": "Most of my clients run regional businesses \u2014 manufacturing, distribution, services \u2014 and need an estate plan that respects how those businesses actually operate. The trust language has to make sense to a son-in-law running the warehouse and a daughter running finance. Legal elegance is fine; family clarity matters more.",
+    "representative_engagement": "Designed a succession plan for a third-generation Illinois distribution company. Used a defective grantor trust to transfer voting interests to two of three children active in the business, paired with a CRT to fund the inactive sibling's needs without imbalancing the operating control.",
+    "years_experience": 23,
+    "headshot_url": "",
+    "fee_structure": "flat",
+    "personal_bio": "I work with operators. My clients tend to be people who built something \u2014 a manufacturing line, a distribution network \u2014 and they want to understand the structure I am proposing the way they understand their business. I am plainspoken, I avoid jargon, and I would rather take an extra meeting than send a glossy memo."
+  },
+  {
+    "advisor_id": "adv_024",
+    "name": "Rachel Donnelly",
+    "firm": "Donnelly Special Needs Planning",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "CA",
+      "OR"
+    ],
+    "licensed_states": [
+      "CA",
+      "OR",
+      "WA",
+      "NV"
+    ],
+    "trust_types_handled": [
+      "special_needs",
+      "revocable"
+    ],
+    "minimum_aum_usd": 250000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "distribution_control",
+      "estate_planning_heirs"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "real_estate"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "conservative",
+    "communication_style": "high_touch",
+    "philosophy": "Special needs trusts are not asset-protection vehicles dressed in different clothes. They are about preserving means-tested benefits while making a real life possible \u2014 therapies, housing, travel, dignity. I draft them slowly, in close conversation with families and case managers, because every clause has a downstream effect on Medicaid or SSI eligibility that families discover too late if it is not surfaced now.",
+    "representative_engagement": "Built a third-party special needs trust for a young adult with autism, paired with a coordinated parental estate plan. Layered in a pooled-trust backup in case the named trustee predeceased the beneficiary, and coordinated with the regional center to protect ongoing service eligibility.",
+    "years_experience": 16,
+    "headshot_url": "",
+    "fee_structure": "flat",
+    "personal_bio": "This is family work. Special-needs planning is not a sub-specialty I dabble in; it is all I do, and I do it slowly because the stakes are high and the rules change. I am patient, careful, and I take more time on each engagement than the rates would suggest. Families do not hire me because I am the cheapest option."
+  },
+  {
+    "advisor_id": "adv_025",
+    "name": "Sebastian Vrana",
+    "firm": "Vrana Digital Assets Trust",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "FL",
+      "WY"
+    ],
+    "licensed_states": [
+      "FL",
+      "WY"
+    ],
+    "trust_types_handled": [
+      "dapt",
+      "irrevocable_grantor",
+      "revocable"
+    ],
+    "minimum_aum_usd": 3000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "privacy"
+    ],
+    "asset_specializations": [
+      "crypto",
+      "concentrated_stock"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "executive_summary",
+    "philosophy": "Crypto-heavy estates fail at custody and reporting before they fail at structure. I focus the engagement there first \u2014 multi-sig schemes, custody-of-keys provisions, instructions for trustees who do not know what a hardware wallet is. The trust language is straightforward once the operational layer is solved. Most attorneys reverse the order and the client pays for it on death.",
+    "representative_engagement": "Built a Florida-situs trust around a $20M digital-asset portfolio for a founder who wanted asset protection without the optics of an offshore structure. Layered a Wyoming DAPT for the most-appreciated cold-storage holdings and authored a custody and recovery protocol that the corporate trustee could actually execute.",
+    "years_experience": 12,
+    "headshot_url": "",
+    "fee_structure": "hourly",
+    "personal_bio": "I have worked exclusively with crypto-heavy estates for eight years. I am direct, I move quickly, and I assume my clients understand the technology. If you need an attorney to learn what cold storage is during the engagement, I am probably not your fit. I would rather refer you to someone good than slow my clients down."
+  },
+  {
+    "advisor_id": "adv_026",
+    "name": "Diane Holloway",
+    "firm": "Holloway Estates",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "NY",
+      "MA"
+    ],
+    "licensed_states": [
+      "NY",
+      "MA",
+      "CT"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "irrevocable_non_grantor",
+      "crt"
+    ],
+    "minimum_aum_usd": 4000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "conservative",
+    "communication_style": "executive_summary",
+    "philosophy": "I draft conservatively and I write briefly. The estate plans I prefer are ones where, ten years on, the family rarely has to think about them. That requires getting the standards right at the front end \u2014 health-and-education distributions, investment direction, succession of trustees \u2014 and it requires resisting the temptation to over-engineer for hypothetical scenarios that never arrive.",
+    "representative_engagement": "Restated a 1990s-era family trust for a multi-generational New England family that had outgrown its original structure. Replaced individual co-trustees with a directed-trustee arrangement, simplified the distribution standard, and reduced the overall page count by sixty percent. The family's review committee approved the revisions in a single meeting.",
+    "personal_bio": "I write briefly because I read carefully. My clients tend to be old-line New England families who do not want a lot of fuss in their estate plans, and that suits me. I am understated, precise, and I would rather send a one-page summary than a fifteen-page memo. Outside work I keep bees.",
+    "years_experience": 26,
+    "headshot_url": "",
+    "fee_structure": "flat"
+  },
+  {
+    "advisor_id": "adv_027",
+    "name": "Reuben Salas",
+    "firm": "Salas & Greene Trust Counsel",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "IL",
+      "MO",
+      "TX"
+    ],
+    "licensed_states": [
+      "IL",
+      "MO",
+      "TX"
+    ],
+    "trust_types_handled": [
+      "irrevocable_grantor",
+      "irrevocable_non_grantor",
+      "dapt",
+      "dynasty",
+      "crt",
+      "clt"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "business_succession",
+      "tax_optimization",
+      "asset_protection"
+    ],
+    "asset_specializations": [
+      "private_business",
+      "concentrated_stock",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "educational",
+    "philosophy": "Aggressive planning only works when the client understands it. I teach my way through engagements \u2014 defective grantor trusts, valuation discounts, GRAT structures \u2014 because a client who cannot defend the position will eventually back down from it. The structures I build hold up because the people who own them know exactly why they exist.",
+    "representative_engagement": "Designed a multi-generation transfer plan for a third-generation Midwestern manufacturing family approaching a $200M sale. Used a stack of GRATs and a defective grantor trust to move pre-sale value out of the estate, walked the family through the mechanics in a series of four educational sessions, and closed the planning before the LOI was signed.",
+    "personal_bio": "I push to the edge of what the regulations clearly allow, but I never expect a client to take a position they cannot explain back to me. I run a teaching practice \u2014 slides, worked examples, all of it. Aggressive in tax, methodical in process, patient in the explanation.",
+    "years_experience": 18,
+    "headshot_url": "",
+    "fee_structure": "hourly"
+  },
+  {
+    "advisor_id": "adv_028",
+    "name": "Camille Ferrand",
+    "firm": "Ferrand Private Counsel",
+    "role": "trust_attorney",
+    "bar_jurisdictions": [
+      "FL",
+      "NY"
+    ],
+    "licensed_states": [
+      "FL",
+      "NY"
+    ],
+    "trust_types_handled": [
+      "dapt",
+      "irrevocable_grantor",
+      "dynasty",
+      "revocable"
+    ],
+    "minimum_aum_usd": 8000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "asset_protection",
+      "estate_planning_heirs",
+      "privacy"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business",
+      "real_estate"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "high_touch",
+    "philosophy": "I run a small, high-contact practice for clients whose situations move quickly and whose stakes are public. The structures I build are aggressive because that is what the work requires; the relationship is high-touch because that is what holds it together. I am the attorney clients call at midnight; I am also the attorney who will pick up.",
+    "representative_engagement": "Restructured asset protection for a media executive whose visibility had attracted a series of frivolous suits. Layered a Florida revocable trust, a Wyoming DAPT, and a single-member LLC structure for the most exposed real estate, with notice provisions that triggered legal review before any distribution. We closed the planning in six weeks; she calls me weekly.",
+    "personal_bio": "I keep my client list small enough that every one of them has my mobile. I am direct, I am responsive, and I am willing to be aggressive in structure if the client's situation demands it. I am also willing to tell a client they do not need what they came in asking for. Both happen often.",
+    "years_experience": 17,
+    "headshot_url": "",
+    "fee_structure": "retainer"
+  },
+  {
+    "advisor_id": "adv_029",
+    "name": "Owen Pritchett",
+    "firm": "Pritchett Family Counsel",
+    "role": "estate_planner",
+    "bar_jurisdictions": [
+      "CO",
+      "WY"
+    ],
+    "licensed_states": [
+      "CO",
+      "WY",
+      "UT"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "special_needs"
+    ],
+    "minimum_aum_usd": 1500000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "distribution_control"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "real_estate",
+      "private_business"
+    ],
+    "typical_client_size": "HNW",
+    "risk_orientation": "conservative",
+    "communication_style": "collaborative",
+    "philosophy": "Estate planning is family work, and the families I serve usually need to talk through it before they sign. I do not charge for early conversations because I think they are part of the work. The plans I draft are simple by preference \u2014 most families do not need complexity, and complexity is what creates problems decades later.",
+    "representative_engagement": "Coordinated estate planning for a Colorado ranching family with three children, two of whom were active in the operation. Used a revocable trust with carved-out land partnership interests to keep operating control with the active children while preserving an equal economic share for the third. Took eight meetings; the family thanked me for each one.",
+    "personal_bio": "I came to estate planning after fifteen years as a high-school teacher, and the patience that requires has stayed with me. I work in conversation, I assume nothing, and I am conservative about complexity. The families I serve well are ones who want a steady hand and a careful pace. The ones who want speed go elsewhere.",
+    "years_experience": 19,
+    "headshot_url": "",
+    "fee_structure": "flat"
+  },
+  {
+    "advisor_id": "adv_030",
+    "name": "Yusuf Adigun",
+    "firm": "Adigun & Brooks Wealth",
+    "role": "wealth_manager",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "TX",
+      "CA",
+      "NY",
+      "IL",
+      "FL"
+    ],
+    "trust_types_handled": [
+      "revocable",
+      "irrevocable_grantor",
+      "crt",
+      "dynasty"
+    ],
+    "minimum_aum_usd": 5000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "business_succession",
+      "charitable_giving",
+      "tax_optimization"
+    ],
+    "asset_specializations": [
+      "private_business",
+      "diversified_equities",
+      "concentrated_stock"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "moderate",
+    "communication_style": "collaborative",
+    "philosophy": "Coordinating wealth across a family is a long conversation, not a one-time engagement. I work with families who want a single point of contact across counsel, accounting, and investment management \u2014 someone who shows up to the family meeting, runs the calendar, and follows up the next day. I am collaborative with specialists and direct with families.",
+    "representative_engagement": "Built a multi-generational coordination structure for a Texas family with operating businesses in three states and inherited real estate in two more. Coordinated three counsel teams, two CPA firms, and a private trust company through a single quarterly cycle. The family stopped getting conflicting advice within two quarters.",
+    "personal_bio": "I am the advisor who sends the agenda the day before and the recap the day after. I am collaborative by temperament \u2014 I work with three or four counsel teams on most of my families \u2014 and I think the best wealth managers know when to defer to specialists. I am moderate in risk, patient in process, and I keep my Tuesday afternoons open for client calls.",
+    "years_experience": 21,
+    "headshot_url": "",
+    "fee_structure": "retainer"
+  },
+  {
+    "advisor_id": "adv_031",
+    "name": "Tessa Brookmeyer",
+    "firm": "Brookmeyer Tax Strategy",
+    "role": "tax_advisor",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "CA",
+      "NV",
+      "WA"
+    ],
+    "trust_types_handled": [
+      "crt",
+      "clt",
+      "irrevocable_grantor",
+      "ing"
+    ],
+    "minimum_aum_usd": 4000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "tax_optimization",
+      "charitable_giving",
+      "asset_protection"
+    ],
+    "asset_specializations": [
+      "concentrated_stock",
+      "private_business",
+      "crypto"
+    ],
+    "typical_client_size": "VHNW",
+    "risk_orientation": "aggressive",
+    "communication_style": "collaborative",
+    "philosophy": "Tax planning at this level is iterative. We model, we pressure-test, we document, we adjust. The clients who do best with me are the ones who want to be in the modeling \u2014 to argue with me about a position before we take it. Aggressive without rigor is reckless; rigorous without conviction is timid. I aim for the middle.",
+    "representative_engagement": "Designed a coordinated CRUT-and-ING strategy for a tech founder relocating from California to Nevada ahead of a major liquidity event. Modeled fourteen scenarios across timing, residency-establishment, and trust funding, and built a decision framework the founder used to make the final call himself.",
+    "personal_bio": "I work in models, but I do my best thinking out loud. I want clients who push back, who argue with my assumptions, and who want to be in the room when the position gets defended. I am aggressive in tax planning and collaborative in process \u2014 the two are not in tension when the documentation is right.",
+    "years_experience": 16,
+    "headshot_url": "",
+    "fee_structure": "flat"
+  },
+  {
+    "advisor_id": "adv_032",
+    "name": "Margaret Wycliffe",
+    "firm": "Wycliffe Trust Company",
+    "role": "trust_officer",
+    "bar_jurisdictions": [],
+    "licensed_states": [
+      "DE",
+      "SD"
+    ],
+    "trust_types_handled": [
+      "dynasty",
+      "irrevocable_grantor",
+      "irrevocable_non_grantor"
+    ],
+    "minimum_aum_usd": 20000000,
+    "accepting_new_clients": true,
+    "primary_purposes": [
+      "estate_planning_heirs",
+      "distribution_control",
+      "privacy"
+    ],
+    "asset_specializations": [
+      "diversified_equities",
+      "private_credit"
+    ],
+    "typical_client_size": "UHNW",
+    "risk_orientation": "conservative",
+    "communication_style": "executive_summary",
+    "philosophy": "I administer dynasty trusts for families whose horizons measure in generations. The work is conservative by definition and slow by design. I write briefly, I distribute carefully, and I think the best dynasty trustee is the one whose decisions never have to be litigated. My job is continuity, not creativity.",
+    "representative_engagement": "Provided continuity of trustee services for a six-generation family trust through a contested non-judicial settlement and a trustee-succession event. Maintained investment policy continuity by holding the investment direction with a separate committee and limiting the corporate trustee's role to discretionary distributions and reporting.",
+    "personal_bio": "I am understated by personality and by job description. The families I serve hire me for steadiness, not for warmth. I write short letters, I make conservative decisions, and I expect to be the trustee for the next thirty years. If you want a relationship-driven advisor, I am not your person; if you want a fiduciary who will outlast the conflicts, I am.",
+    "years_experience": 31,
+    "headshot_url": "",
+    "fee_structure": "aum_pct"
+  }
+]
